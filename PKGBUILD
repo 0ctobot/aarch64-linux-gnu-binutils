@@ -3,7 +3,7 @@
 
 # binutils-gdb master, to go with Neutrino GCC. The source is a git archive of
 # $_commit; make it with:
-#   git -C ~/toolchains/src/binutils archive --format=tar \
+#   git -C ~/neutrino/toolchain/src/binutils archive --format=tar \
 #     --prefix=binutils-trunk-${_commit:0:8}/ $_commit | zstd -T4 -10 \
 #     -o binutils-trunk-${_commit:0:8}.tar.zst
 # Built by the Neutrino GCC host compiler in $_hostcc, linking libstdc++ and
@@ -11,9 +11,9 @@
 
 _target=aarch64-linux-gnu
 pkgname=$_target-binutils-trunk
-_commit=e925f30c0d309af567e5dec30caf86fcbb994527
+_commit=380978415f02c6b5d9923cd5eed7fdd0744e9f66
 _basever=2.47.50
-_datestamp=20261216
+_datestamp=20261222
 pkgver=$_basever.r$_datestamp.g${_commit:0:8}
 _pkgver="${pkgver}"
 pkgrel=1
@@ -25,10 +25,10 @@ depends=(zlib libelf zstd)
 provides=("$_target-binutils=$_basever")
 conflicts=($_target-binutils)
 source=(binutils-trunk-${_commit:0:8}.tar.zst)
-sha256sums=('7591c175e55fd5daf452bad7e4793e6511de33d675ba9d85f372ab43d60c32e6')
+sha256sums=('468530da0a3055f8a4dac1680aa8aa19f1baf7c666904ce7e929c314f64ef429')
 
 _basedir=binutils-trunk-${_commit:0:8}
-_hostcc=$HOME/toolchains/gcc-17-host
+_hostcc=$HOME/neutrino/toolchain/gcc-17-host
 
 prepare() {
   cd $_basedir
