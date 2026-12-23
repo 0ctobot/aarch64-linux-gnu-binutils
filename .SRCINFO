@@ -1,6 +1,6 @@
 pkgbase = aarch64-linux-gnu-binutils-trunk
 	pkgdesc = A set of programs to assemble and manipulate binary and object files for the ARM64 target (binutils trunk)
-	pkgver = 2.47.50.r20261222.gbbc84869
+	pkgver = 2.47.50.r20261223.gc6ee65f7
 	pkgrel = 1
 	url = https://sourceware.org/binutils/
 	arch = x86_64
@@ -10,7 +10,7 @@ pkgbase = aarch64-linux-gnu-binutils-trunk
 	depends = zstd
 	provides = aarch64-linux-gnu-binutils=2.47.50
 	conflicts = aarch64-linux-gnu-binutils
-	source = binutils-trunk-bbc84869.tar.zst
-	sha256sums = 9934bd41af0066380a0631ffa27ea3fd009fa530af372b82bb542e4333bb2ca5
+	source = binutils-trunk-c6ee65f7.tar.zst
+	sha256sums = 877c6b947d580ad30c843638e503adc387c4f8ce809b97b8338680385777e660
 
 pkgname = aarch64-linux-gnu-binutils-trunk

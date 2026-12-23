@@ -11,9 +11,9 @@
 
 _target=aarch64-linux-gnu
 pkgname=$_target-binutils-trunk
-_commit=bbc84869a28767a1a116ccc8b76f0fbd41314d05
+_commit=c6ee65f73d9e239260c059b8f1566581939e1221
 _basever=2.47.50
-_datestamp=20261222
+_datestamp=20261223
 pkgver=$_basever.r$_datestamp.g${_commit:0:8}
 _pkgver="${pkgver}"
 pkgrel=1
@@ -25,7 +25,7 @@ depends=(zlib libelf zstd)
 provides=("$_target-binutils=$_basever")
 conflicts=($_target-binutils)
 source=(binutils-trunk-${_commit:0:8}.tar.zst)
-sha256sums=('9934bd41af0066380a0631ffa27ea3fd009fa530af372b82bb542e4333bb2ca5')
+sha256sums=('877c6b947d580ad30c843638e503adc387c4f8ce809b97b8338680385777e660')
 
 _basedir=binutils-trunk-${_commit:0:8}
 _hostcc=$HOME/neutrino/toolchain/gcc-17-host
